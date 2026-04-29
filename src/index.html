@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build-A-Brain Attention Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <!-- Zone labels pinned to sides -->
+  <div class="zone-label" id="lbl-sensation">
+    <span class="lbl-tag">SENSATION</span>
+    <p class="lbl-desc">Stuff hitting your senses before the brain sorts it out.</p>
+  </div>
+  <div class="zone-label" id="lbl-attention">
+    <span class="lbl-tag">ATTENTION</span>
+    <p class="lbl-desc">The filter. More focus means less gets through.</p>
+  </div>
+  <div class="zone-label" id="lbl-perception">
+    <span class="lbl-tag">PERCEPTION</span>
+    <p class="lbl-desc">What the brain finally turns into something recognizable.</p>
+  </div>
+
+  <!-- Title -->
+  <div id="title-block">
+    <h1>Attention Funnel</h1>
+    <p>A rough model of how sensation gets turned into perception.</p>
+    <p class="topic-line">Topics: Sensation &amp; Perception + Attention</p>
+  </div>
+
+  <!-- Controls -->
+  <div id="controls">
+    <div class="ctrl-row">
+      <label for="attention-slider">
+        Attention Focus&nbsp;<strong id="attn-val">50%</strong>
+      </label>
+      <input type="range" id="attention-slider" min="0" max="100" value="50" />
+    </div>
+    <div class="ctrl-row btn-row">
+      <button id="btn-distract">Add noise</button>
+      <button id="btn-focus">Focus</button>
+      <button id="btn-reset">Reset</button>
+    </div>
+    <div id="attention-readout">
+      <b id="attention-mode">mixed attention</b>
+      <span id="attention-effect">some input is filtered, some gets interpreted</span>
+    </div>
+    <p id="ctrl-hint">Low focus = more sensory noise gets interpreted badly. High focus = less gets through, but perception is clearer.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
